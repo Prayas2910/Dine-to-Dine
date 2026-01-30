@@ -59,13 +59,13 @@ import {
 
 // Connected to user project: dine-to-dine
 const firebaseConfig = {
-  apiKey: "AIzaSyB9cgzHt8O1vh8IC-oROFIbUFshxPtalho",
-  authDomain: "dine-to-dine.firebaseapp.com",
-  projectId: "dine-to-dine",
-  storageBucket: "dine-to-dine.firebasestorage.app",
-  messagingSenderId: "916685263541",
-  appId: "1:916685263541:web:43720576672f02364664fc",
-  measurementId: "G-M6V54RPZBH"
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
+  measurementId: ""
 };
 
 const app = initializeApp(firebaseConfig);
@@ -73,7 +73,7 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 const googleProvider = new GoogleAuthProvider();
 const appId = typeof __app_id !== 'undefined' ? __app_id : 'dine-to-dine-v1';
-const apiKeyGemini = "AIzaSyDefctlb80Kui_6cnDBjU7YsD2VelDsFKU";
+const apiKeyGemini = "";
 
 const AUTHORIZED_STAFF_IDS = ['STAFF001', 'STAFF002', 'CHEF01', 'MANAGER01'];
 
